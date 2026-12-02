@@ -8,7 +8,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
-import { Mail, MapPin, CheckCircle } from "lucide-react";
+import { Mail, CheckCircle } from "lucide-react";
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
@@ -38,11 +38,6 @@ export default function ContactPage() {
             <div className="mt-10 space-y-6">
               {[
                 { icon: Mail, label: "Email", value: company.email },
-                {
-                  icon: MapPin,
-                  label: "Address",
-                  value: `${company.address.street}, ${company.address.city}, ${company.address.state} ${company.address.zip}`,
-                },
               ].map(({ icon: Icon, label, value }) => (
                 <div key={label} className="flex items-start gap-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-border bg-muted">

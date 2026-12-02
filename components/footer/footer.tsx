@@ -15,11 +15,6 @@ export function Footer() {
             <p className="mt-6 max-w-sm text-sm leading-relaxed text-primary-foreground/75">
               {company.description}
             </p>
-            <p className="mt-6 text-sm leading-relaxed text-primary-foreground/75">
-              {company.address.street}
-              <br />
-              {company.address.city}, {company.address.state} {company.address.zip}
-            </p>
             <a
               href={`mailto:${company.email}`}
               className="mt-3 inline-block text-sm text-primary-foreground underline decoration-primary-foreground/30 underline-offset-4 hover:decoration-primary-foreground"
