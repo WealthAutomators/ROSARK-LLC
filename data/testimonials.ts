@@ -6,7 +6,7 @@ export const testimonials: Testimonial[] = [
     name: "Elena P.",
     rating: 5,
     text: "Really happy with the Haven Knit Throw. Generous sofa-length drape was the reason I chose it, and it lives up to it. Soft, low-pill yarn is a nice bonus.",
-    location: "Marietta, GA",
+    location: "Austin, TX",
   },
   {
     id: "2",
